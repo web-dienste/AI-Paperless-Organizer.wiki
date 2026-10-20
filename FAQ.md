@@ -40,4 +40,4 @@ Der Organizer arbeitet mit einem einzigen Paperless-Token und sieht, was dieser 
 Ein Ein-Personen-Projekt in der Freizeit, MIT-Lizenz, ohne Bezahlversion, täglich am eigenen Archiv mit gut 5.000 Dokumenten im Einsatz. Hört das Projekt irgendwann auf, bleibt dein Archiv, wie es ist: Alles, was der Organizer schreibt, sind normale Paperless-Metadaten.
 
 **Wo melde ich Fehler oder Wünsche?**
-Als [Issue auf GitHub](https://github.com/syberx/AI-Paperless-Organizer/issues), am besten mit Backend-Log (`docker compose logs --tail 200 backend`) und Paperless-Version.
+Als [Issue auf GitHub](https://github.com/web-dienste/AI-Paperless-Organizer/issues), am besten mit Backend-Log (`docker compose logs --tail 200 backend`) und Paperless-Version.

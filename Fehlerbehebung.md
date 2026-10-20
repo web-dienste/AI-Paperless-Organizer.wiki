@@ -86,4 +86,4 @@ Die häufigsten Probleme, sortiert nach Bereich. Weitere stehen auf den Seiten d
 | Anmelde-Link lädt nicht | Port `53682:53683` und Browser auf dem Docker-Rechner, siehe [Cloud-Import](Cloud-Import#google-drive-onedrive-dropbox). |
 | WebDAV: Test OK, Downloads 404 | URL ohne Pfad, Pfad komplett ins Feld „Ordner / Pfad“. |
 
-Nichts davon passt? Ein [Issue](https://github.com/syberx/AI-Paperless-Organizer/issues) mit Backend-Log und Paperless-Version hilft am meisten.
+Nichts davon passt? Ein [Issue](https://github.com/web-dienste/AI-Paperless-Organizer/issues) mit Backend-Log und Paperless-Version hilft am meisten.

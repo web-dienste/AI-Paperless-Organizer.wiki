@@ -18,6 +18,6 @@
 - [Sicherheit und Datenschutz](Sicherheit-und-Datenschutz)
 
 **Links**
-- [Repository](https://github.com/syberx/AI-Paperless-Organizer)
-- [Kurzanleitung](https://github.com/syberx/AI-Paperless-Organizer/blob/main/docs/QUICKSTART.md)
-- [Changelog](https://github.com/syberx/AI-Paperless-Organizer/blob/main/CHANGELOG.md)
+- [Repository](https://github.com/web-dienste/AI-Paperless-Organizer)
+- [Kurzanleitung](https://github.com/web-dienste/AI-Paperless-Organizer/blob/main/docs/QUICKSTART.md)
+- [Changelog](https://github.com/web-dienste/AI-Paperless-Organizer/blob/main/CHANGELOG.md)

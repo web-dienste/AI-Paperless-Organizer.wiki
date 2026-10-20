@@ -1,1 +1,1 @@
-Stand: Oktober 2026 · [AI Paperless Organizer](https://github.com/syberx/AI-Paperless-Organizer) · MIT-Lizenz · Fehler im Wiki? Gerne als [Issue](https://github.com/syberx/AI-Paperless-Organizer/issues) melden.
+Stand: Oktober 2026 · [AI Paperless Organizer](https://github.com/web-dienste/AI-Paperless-Organizer) · MIT-Lizenz · Fehler im Wiki? Gerne als [Issue](https://github.com/web-dienste/AI-Paperless-Organizer/issues) melden.

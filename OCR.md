@@ -82,7 +82,7 @@ Tab **„Vergleich“**: dasselbe Dokument mit bis zu fünf Modellen nacheinande
 
 Danach bewertet auf Wunsch ein Cloud-Modell die Ergebnisse in zehn Kategorien (IBAN, Beträge, Daten, erfundener Text …). Dafür braucht es einen Cloud-Anbieter mit Key, Ollama geht dafür nicht. Hinweis: Dabei gehen die erkannten Texte an diesen Anbieter.
 
-Ergebnisse aus dem eigenen Test stehen im [OCR-Benchmark](https://github.com/syberx/AI-Paperless-Organizer/tree/main/docs/ocr-benchmark). Wichtigste Erkenntnis: `qwen3-vl:8b-instruct` lässt wegen Sicherheitsfiltern IBANs weg, die 4b-Variante nicht.
+Ergebnisse aus dem eigenen Test stehen im [OCR-Benchmark](https://github.com/web-dienste/AI-Paperless-Organizer/tree/main/docs/ocr-benchmark). Wichtigste Erkenntnis: `qwen3-vl:8b-instruct` lässt wegen Sicherheitsfiltern IBANs weg, die 4b-Variante nicht.
 
 ## Typische Probleme
 

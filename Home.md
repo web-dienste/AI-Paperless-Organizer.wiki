@@ -2,9 +2,9 @@
 
 Der AI Paperless Organizer ist ein Begleit-Werkzeug für [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx). Er läuft neben Paperless, spricht nur über dessen API und hilft vor allem dabei, ein gewachsenes Archiv aufzuräumen.
 
-> *English:* This wiki is in German because the app's interface is German only. The [English README](https://github.com/syberx/AI-Paperless-Organizer/blob/main/README.en.md) gives an overview.
+> *English:* This wiki is in German because the app's interface is German only. The [English README](https://github.com/web-dienste/AI-Paperless-Organizer/blob/main/README.en.md) gives an overview.
 
-![Doppelte Korrespondenten zusammenführen](https://github.com/syberx/AI-Paperless-Organizer/raw/main/docs/demo-zusammenfuehren.gif)
+![Doppelte Korrespondenten zusammenführen](https://github.com/web-dienste/AI-Paperless-Organizer/raw/main/docs/demo-zusammenfuehren.gif)
 
 ## Was er kann
 
@@ -23,7 +23,7 @@ Der AI Paperless Organizer ist ein Begleit-Werkzeug für [Paperless-ngx](https:/
 2. [KI einrichten](KI-einrichten): welche Funktion welche Einstellung nimmt und welche Ollama-Adresse im Container gilt
 3. [Aufräumen](Aufräumen): der sinnvollste erste Durchlauf
 
-Die Kurzfassung steht in der [Schritt-für-Schritt-Anleitung](https://github.com/syberx/AI-Paperless-Organizer/blob/main/docs/QUICKSTART.md). Das Wiki geht mehr ins Detail.
+Die Kurzfassung steht in der [Schritt-für-Schritt-Anleitung](https://github.com/web-dienste/AI-Paperless-Organizer/blob/main/docs/QUICKSTART.md). Das Wiki geht mehr ins Detail.
 
 ## Paperless-ngx 3 hat eigene KI – wozu dann der Organizer?
 
@@ -45,4 +45,4 @@ Der Organizer ergänzt das um Dinge, die Paperless (Stand 3.3) nicht kann:
 - **Oberfläche nur auf Deutsch**, Standard-Prompts ebenfalls.
 - **Fertige Images nur für x86-64** (kein Raspberry Pi, kein ARM-NAS).
 
-Bei Problemen: [Fehlerbehebung](Fehlerbehebung) und [FAQ](FAQ). Fehler gerne als [Issue](https://github.com/syberx/AI-Paperless-Organizer/issues) melden.
+Bei Problemen: [Fehlerbehebung](Fehlerbehebung) und [FAQ](FAQ). Fehler gerne als [Issue](https://github.com/web-dienste/AI-Paperless-Organizer/issues) melden.

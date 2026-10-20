@@ -46,7 +46,7 @@ Worauf es ankommt:
 ## Selbst bauen
 
 ```bash
-git clone https://github.com/syberx/AI-Paperless-Organizer.git
+git clone https://github.com/web-dienste/AI-Paperless-Organizer.git
 cd AI-Paperless-Organizer
 docker compose up -d --build
 ```
