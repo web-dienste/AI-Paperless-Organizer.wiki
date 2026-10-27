@@ -11,6 +11,7 @@
 - [Dokumenten-Chat](Dokumenten-Chat)
 - [Duplikate und Ballast](Duplikate-und-Ballast)
 - [Cloud-Import](Cloud-Import)
+- [API für eigene Programme](API)
 
 **Hilfe**
 - [Fehlerbehebung](Fehlerbehebung)

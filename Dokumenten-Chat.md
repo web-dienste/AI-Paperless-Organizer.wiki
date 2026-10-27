@@ -90,4 +90,4 @@ Sinnvolle Reihenfolge: erst OCR und Klassifizierung, dann den Index bauen. Ein a
 
 ## Von außen abfragen
 
-Unter Einstellungen → „Externe API (RAG Chat)“ lassen sich API-Keys erzeugen und die Schnittstelle unter `/docs` ansehen. Achtung: Die Chat-Schnittstelle nimmt auch Anfragen ohne Key an. Mehr unter [Sicherheit und Datenschutz](Sicherheit-und-Datenschutz).
+Unter Einstellungen → „Externe API (RAG Chat)“ lassen sich API-Keys erzeugen und die Schnittstelle unter `/docs` ansehen; Beispiele stehen unter [API für eigene Programme](API). Achtung: Die Chat-Schnittstelle nimmt auch Anfragen ohne Key an. Mehr unter [Sicherheit und Datenschutz](Sicherheit-und-Datenschutz).
