@@ -2,7 +2,7 @@
 
 Der AI Paperless Organizer ist ein Begleit-Werkzeug für [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx). Er läuft neben Paperless, spricht nur über dessen API und hilft vor allem dabei, ein gewachsenes Archiv aufzuräumen.
 
-> *English:* This wiki is in German because the app's interface is German only. The [English README](https://github.com/web-dienste/AI-Paperless-Organizer/blob/main/README.en.md) gives an overview.
+> *English:* This wiki is in German. The app itself also runs in English (Settings → “Sprache / Language”). The [English README](https://github.com/web-dienste/AI-Paperless-Organizer/blob/main/README.en.md) gives an overview.
 
 ![Doppelte Korrespondenten zusammenführen](https://github.com/web-dienste/AI-Paperless-Organizer/raw/main/docs/demo-zusammenfuehren.gif)
 
@@ -42,7 +42,7 @@ Der Organizer ergänzt das um Dinge, die Paperless (Stand 3.3) nicht kann:
 
 - **Backup von Paperless.** Der Organizer ändert und löscht Daten in deinem Archiv. Zusammenführen und Löschen lassen sich nicht zurücknehmen.
 - **Nur im Heimnetz oder über VPN betreiben.** Die API des Organizers hat keine Anmeldung. Mehr unter [Sicherheit und Datenschutz](Sicherheit-und-Datenschutz).
-- **Oberfläche nur auf Deutsch**, Standard-Prompts ebenfalls.
+- **Oberfläche auf Deutsch oder Englisch** (Einstellungen → „Sprache / Language“). Die Standard-Prompts sind deutsch.
 - **Fertige Images nur für x86-64** (kein Raspberry Pi, kein ARM-NAS).
 
 Bei Problemen: [Fehlerbehebung](Fehlerbehebung) und [FAQ](FAQ). Fehler gerne als [Issue](https://github.com/web-dienste/AI-Paperless-Organizer/issues) melden.

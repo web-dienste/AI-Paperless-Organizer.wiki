@@ -28,7 +28,7 @@ Mit Ollama nichts außer Strom. Mit Cloud-Anbietern zeigen Klassifizierer-Verlau
 Nein. Zusammenführen, Löschen und Klassifizieren schreiben direkt nach Paperless. Deshalb vorher ein Backup von Paperless, und neue Funktionen erst an wenigen Dokumenten ausprobieren.
 
 **Gibt es eine englische Oberfläche?**
-Noch nicht. Oberfläche und Standard-Prompts sind deutsch. Die Prompts des Klassifizierers lassen sich je Feld anpassen, dann kommen auch englische Titel heraus.
+Ja. In den Einstellungen ganz oben „Sprache / Language“ auf English stellen. Das gilt für die ganze Installation, auch für Hintergrund-Jobs wie den Watchdog. Begründungen, Chat-Antworten und Meldungen kommen dann auf Englisch. Titel und Zusammenfassungen schreibt der Klassifizierer weiter in der Sprache des Dokuments, die Standard-Prompts sind deutsch. Wer für deutsche Dokumente englische Titel will, passt die Prompts des Klassifizierers je Feld an.
 
 **Hat der Organizer eine Anmeldung?**
 Nein. Das optionale Passwort sperrt nur die Oberfläche. Nur im Heimnetz oder über VPN betreiben.
